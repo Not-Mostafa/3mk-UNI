@@ -38,7 +38,7 @@
 
 You can download the latest version of the app directly from this repository.
 
-### [**⬇️ Click Here to Download APK**](build/app/outputs/flutter-apk/app-release.apk)
+### [**⬇️ Click Here to Download APK**](release/3mk-NU.apk)
 
 ### **Installation Steps (Android)**
 
